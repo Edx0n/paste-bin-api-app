@@ -1,0 +1,1 @@
+package dev.edx0n.pastebinapi.model; import java.time.Instant; public record Paste(String id, String content, String language, boolean burnAfterRead, Instant createdAt, int views) {}

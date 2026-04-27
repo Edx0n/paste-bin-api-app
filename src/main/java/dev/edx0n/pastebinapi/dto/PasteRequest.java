@@ -1,0 +1,1 @@
+package dev.edx0n.pastebinapi.dto; import jakarta.validation.constraints.NotBlank; public record PasteRequest(@NotBlank String content, String language, boolean burnAfterRead) {}
